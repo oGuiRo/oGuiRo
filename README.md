@@ -8,7 +8,7 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=22&duration=3200&pause=900&color=007AFF&center=true&vCenter=true&width=720&lines=Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Suporte+N2%2C+Sustenta%C3%A7%C3%A3o+e+Banco+de+Dados;An%C3%A1lise+de+Logs%2C+SQL+e+Qualidade+de+Software+(QA);Construindo+ferramentas+pr%C3%A1ticas+para+resolver+problemas" alt="Typing Animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=22&duration=3200&pause=900&color=007AFF&center=true&vCenter=true&width=720&lines=Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Suporte+N2%2C+An%C3%A1lise+de+Logs+e+Banco+de+Dados;PDV%2C+Retaguarda+Gerencial+e+Qualidade+de+Software+(QA);Construindo+ferramentas+pr%C3%A1ticas+para+resolver+problemas" alt="Typing Animation" />
 
 <br>
 
@@ -26,15 +26,17 @@
 
 </div>
 
-Olá! Sou estudante de **Análise e Desenvolvimento de Sistemas (FAESA)** e atuo na linha de frente de **Suporte N2, Sustentação e Bancos de Dados**.
+Olá! Sou estudante de **Análise e Desenvolvimento de Sistemas (FAESA)** e atuo na linha de frente como **Técnico de Suporte N2**.
 
-Minha base vem da prática diária investigando logs, analisando regras de negócio, validando rotinas e manipulando bancos de dados relacionais (**PostgreSQL** e **Firebird**). No universo de desenvolvimento, foco em **entender o problema real**, estruturar soluções funcionais com apoio de ferramentas modernas e atuar na **qualidade de software (QA)** — testando fluxos, identificando falhas e propondo melhorias de experiência e arquitetura.
+No meu dia a dia, trabalho investigando incidentes entre **PDV** e o módulo gerencial/administrativo (**Retaguarda**), validando se as rotinas operacionais do sistema estão sendo executadas corretamente, analisando logs e realizando consultas e manutenções em bancos de dados **PostgreSQL** (além de possuir experiência prévia com **Firebird**). Quando identifico falhas de comportamento ou necessidade de alteração no sistema, documento o cenário e escalo o diagnóstico para o time de **Análise Técnica**, que estrutura as demandas (QPs) para o Desenvolvimento.
+
+Fora do suporte, direciono meu perfil técnico para **entender o problema real**, apoiar a criação de ferramentas práticas para a equipe e atuar na **qualidade de software (QA)** — testando fluxos, homologando funcionalidades e sugerindo melhorias de produto.
 
 Atualmente, meu foco está em:
 
-* 🗄️ **Dados & Sustentação:** Consultas SQL, análise de logs, integridade e manutenção de bancos de dados
+* 🗄️ **Dados & Diagnóstico N2:** Consultas SQL e manutenção em PostgreSQL, análise de logs de PDV e validação de rotinas no Retaguarda
 * 🧪 **QA & Análise Funcional:** Testes de funcionalidades, homologação, reporte estruturado de bugs e sugestões de melhoria
-* 🛠️ **Soluções Práticas & Web:** Criação de ferramentas internas para otimizar rotinas de atendimento e suporte
+* 🛠️ **Soluções Práticas & Web:** Criação de ferramentas internas para agilizar rotinas de atendimento e suporte
 * 📚 **Evolução Técnica:** Construção sólida dos fundamentos de lógica, APIs, Web e Cloud na graduação
 
 ---
@@ -43,7 +45,7 @@ Atualmente, meu foco está em:
 
 ## `TECNOLOGIAS & VIVÊNCIA`
 
-### Bancos de Dados & Sustentação
+### Bancos de Dados
 
 <img src="https://img.shields.io/badge/PostgreSQL-0D0D0D?style=for-the-badge&logo=postgresql&logoColor=007AFF"/>
 <img src="https://img.shields.io/badge/Firebird-0D0D0D?style=for-the-badge&logo=firebird&logoColor=007AFF"/>
@@ -78,8 +80,8 @@ Atualmente, meu foco está em:
 ### Foco Atual & Prática
 
 ```text
-Suporte N2 & Logs    ████████████████████  dia a dia
-SQL & Bancos         ██████████████████░░  dia a dia
+Suporte N2 & Logs    ████████████████████  dia a dia (PDV / Retaguarda)
+SQL & PostgreSQL     ██████████████████░░  dia a dia (Firebird: exp. prévia)
 QA & Testes          ████████████████░░░░  prática ativa
 Web (HTML/CSS/JS)    ██████████████░░░░░░  projetos
 Node.js & APIs       ██████████░░░░░░░░░░  em evolução
