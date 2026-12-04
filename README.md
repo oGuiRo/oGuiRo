@@ -4,16 +4,16 @@
 <!--                     GUILHERME RODRIGUES                          -->
 <!-- ╚══════════════════════════════════════════════════════════════╝ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d0d0d,50:0A192F,100:007AFF&text=Guilherme%20Rodrigues&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=An%C3%A1lise%20de%20Sistemas%20%E2%80%A2%20Dados%20%E2%80%A2%20QA%20%E2%80%A2%20Solu%C3%A7%C3%B5es%20Web&descAlignY=60&descSize=17&animation=twinkling" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d0d0d,50:0A192F,100:007AFF&text=Guilherme%20Rodrigues&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=An%C3%A1lise%20de%20Sistemas%20%E2%80%A2%20Dados%20%E2%80%A2%20QA%20%E2%80%A2%20Sustenta%C3%A7%C3%A3o&descAlignY=60&descSize=18&animation=twinkling" width="100%" />
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=21&duration=3200&pause=900&color=007AFF&center=true&vCenter=true&width=720&lines=Graduando+em+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Sustenta%C3%A7%C3%A3o+de+Sistemas%2C+Bancos+de+Dados+e+QA;Transformando+necessidades+reais+em+ferramentas+%C3%BAteis;Aprendizado+cont%C3%ADnuo+em+desenvolvimento+e+arquitetura" alt="Typing Animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=21&duration=3200&pause=900&color=007AFF&center=true&vCenter=true&width=720&lines=Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Suporte+N2%2C+Sustenta%C3%A7%C3%A3o+%26+Bancos+de+Dados;SQL+(PostgreSQL+%7C+Firebird)+%26+Qualidade+(QA);Construindo+solu%C3%A7%C3%B5es+pr%C3%A1ticas+para+problemas+reais" alt="Typing Animation" />
 
 <br>
 
 <a href="https://github.com/oGuiRo">
-  <img src="https://komarev.com/ghpvc/?username=oGuiRo&label=VISITAS%20AO%20PERFIL&color=007AFF&style=flat-square" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=oGuiRo&label=VISITAS%20AO%20PERFIL&color=007AFF&style=flat-square" alt="Profile views"/>
 </a>
 
 </div>
@@ -26,8 +26,6 @@
 
 </div>
 
-<img align="right" width="250" src="https://capsule-render.vercel.app/api?type=rounded&height=175&color=0d0d0d&text=%3C%2F%3E&fontColor=007AFF&fontSize=75&fontAlignY=55&stroke=007AFF&strokeWidth=1" />
-
 Olá! Sou estudante de **Análise e Desenvolvimento de Sistemas (FAESA)** e atuo na linha de frente de **Suporte N2, Sustentação e Bancos de Dados**.
 
 Minha base vem da prática diária investigando logs, analisando regras de negócio, validando rotinas e manipulando bancos de dados relacionais (**PostgreSQL** e **Firebird**). No universo de desenvolvimento, foco em **entender o problema real**, estruturar soluções funcionais com apoio de ferramentas modernas e atuar na **qualidade de software (QA)** — testando fluxos, identificando falhas e propondo melhorias de experiência e arquitetura.
@@ -39,8 +37,6 @@ Atualmente, meu foco está em:
 * 🛠️ **Soluções Práticas & Web:** Criação de ferramentas internas para otimizar rotinas de atendimento e suporte
 * 📚 **Evolução Técnica:** Construção sólida dos fundamentos de lógica, APIs, Web e Cloud na graduação
 
-<br clear="right"/>
-
 ---
 
 <div align="center">
@@ -49,7 +45,8 @@ Atualmente, meu foco está em:
 
 ### Bancos de Dados & Sustentação
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite&theme=dark" />
+<img src="https://img.shields.io/badge/PostgreSQL-0D0D0D?style=for-the-badge&logo=postgresql&logoColor=007AFF"/>
+<img src="https://img.shields.io/badge/Firebird-0D0D0D?style=for-the-badge&logo=firebird&logoColor=007AFF"/>
 
 <br><br>
 
@@ -61,7 +58,7 @@ Atualmente, meu foco está em:
 
 ### Cloud, Versionamento & Ferramentas
 
-<img src="https://skillicons.dev/icons?i=cloudflare,azure,git,github,gitlab,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=cloudflare,git,github,vscode&theme=dark" />
 
 </div>
 
@@ -102,8 +99,6 @@ APIs, Node.js & Fundamentos Backend             ██████████�
 
 <img src="https://img.shields.io/badge/PostgreSQL-0D0D0D?style=for-the-badge&logo=postgresql&logoColor=007AFF"/>
 <img src="https://img.shields.io/badge/Firebird-0D0D0D?style=for-the-badge&logo=firebird&logoColor=007AFF"/>
-<img src="https://img.shields.io/badge/JavaScript-0D0D0D?style=for-the-badge&logo=javascript&logoColor=007AFF"/>
-<img src="https://img.shields.io/badge/Node.js-0D0D0D?style=for-the-badge&logo=node.js&logoColor=007AFF"/>
 <img src="https://img.shields.io/badge/Cloudflare-0D0D0D?style=for-the-badge&logo=cloudflare&logoColor=007AFF"/>
 <img src="https://img.shields.io/badge/Git-0D0D0D?style=for-the-badge&logo=git&logoColor=007AFF"/>
 <img src="https://img.shields.io/badge/GitHub-0D0D0D?style=for-the-badge&logo=github&logoColor=007AFF"/>
@@ -132,9 +127,8 @@ APIs, Node.js & Fundamentos Backend             ██████████�
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Web-007AFF?style=flat-square&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/Web%20App-007AFF?style=flat-square&logo=googlechrome&logoColor=white"/>
 <img src="https://img.shields.io/badge/Cloudflare%20Workers-171117?style=flat-square&logo=cloudflare&logoColor=007AFF"/>
-<img src="https://img.shields.io/badge/S3%20Integration-171117?style=flat-square&logo=amazons3&logoColor=007AFF"/>
 
 <br><br>
 
@@ -143,7 +137,7 @@ Plataforma web desenvolvida por iniciativa própria para centralizar ferramentas
 <br><br>
 
 <a href="https://suportetecnico.portalunificado.workers.dev/">
-  <img src="https://img.shields.io/badge/ACESSAR%20PROJETO-007AFF?style=for-the-badge&logo=cloudflare&logoColor=white"/>
+<img src="https://img.shields.io/badge/ACESSAR%20PROJETO-007AFF?style=for-the-badge&logo=cloudflare&logoColor=white"/>
 </a>
 
 </div>
@@ -152,13 +146,12 @@ Plataforma web desenvolvida por iniciativa própria para centralizar ferramentas
 
 <td width="50%" valign="top">
 
-<h3 align="center">💰 Novare Finance</h3>
+<h3 align="center">📊 Novare Finance</h3>
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/QA%20%26%20Testes-007AFF?style=flat-square&logo=testinglibrary&logoColor=white"/>
 <img src="https://img.shields.io/badge/An%C3%A1lise%20Funcional-171117?style=flat-square&logo=checkmarx&logoColor=007AFF"/>
-<img src="https://img.shields.io/badge/Produto-171117?style=flat-square&logo=target&logoColor=007AFF"/>
 
 <br><br>
 
@@ -167,7 +160,7 @@ Atuação focada em qualidade de software, validação de fluxos, testes funcion
 <br><br>
 
 <a href="https://finance.novaresystems.com.br/">
-  <img src="https://img.shields.io/badge/CONHECER%20SISTEMA-007AFF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/ACESSAR%20SISTEMA-007AFF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
 </div>
@@ -185,7 +178,7 @@ Atuação focada em qualidade de software, validação de fluxos, testes funcion
 
 <br>
 
-<img src="https://raw.githubusercontent.com/oGuiRo/oGuiRo/output/github-contribution-grid-snake-dark.svg" alt="Snake animation das contribuições" width="85%" />
+<img src="https://raw.githubusercontent.com/oGuiRo/oGuiRo/output/github-contribution-grid-snake-dark.svg" alt="Snake animation das contribuições" width="90%" />
 
 </div>
 
@@ -198,19 +191,19 @@ Atuação focada em qualidade de software, validação de fluxos, testes funcion
 <br>
 
 <a href="https://www.linkedin.com/in/guilherme-rodrigues-de-oliveira-b2869b2b2/">
-  <img src="https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=007AFF"/>
+<img src="https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=007AFF"/>
 </a>
 
 <a href="https://instagram.com/ogui.ro">
-  <img src="https://img.shields.io/badge/Instagram-0D0D0D?style=for-the-badge&logo=instagram&logoColor=007AFF"/>
+<img src="https://img.shields.io/badge/Instagram-0D0D0D?style=for-the-badge&logo=instagram&logoColor=007AFF"/>
 </a>
 
 <a href="mailto:guirodrigues.o2005@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0D0D0D?style=for-the-badge&logo=gmail&logoColor=007AFF"/>
+<img src="https://img.shields.io/badge/Email-0D0D0D?style=for-the-badge&logo=gmail&logoColor=007AFF"/>
 </a>
 
 <a href="https://github.com/oGuiRo">
-  <img src="https://img.shields.io/badge/GitHub-0D0D0D?style=for-the-badge&logo=github&logoColor=007AFF"/>
+<img src="https://img.shields.io/badge/GitHub-0D0D0D?style=for-the-badge&logo=github&logoColor=007AFF"/>
 </a>
 
 <br><br>
